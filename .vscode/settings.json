@@ -1,0 +1,6 @@
+{
+	"chat.agent.enabled": false,
+	"editor.acceptSuggestionOnCommitCharacter": true,
+	"editor.inlineSuggest.enabled": false,
+	"editor.inlineSuggest.experimental.emptyResponseInformation": false
+}
